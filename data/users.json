@@ -1,0 +1,26 @@
+[
+    {
+        "email": "vera@gmail.com",
+        "password": "$2y$10$XEa2BdxRWBRrUlMBTPDANeCeoTJbOYjZFR3LCzatZB6O95bmrE3g6"
+    },
+    {
+        "email": "singgih@gmail.com",
+        "password": "$2y$10$pwVDFk157Y.cvYLFnvdO3ucbbuI9H8gVLwPAl\/sGlUEG334RRxa9u"
+    },
+    {
+        "email": "kel5@gmail.com",
+        "password": "$2y$12$dlv1O\/h2MCpfU2lbh8WDIOk5bi4YkICB3tC.Z52yBzzE3NYT.9CVG"
+    },
+    {
+        "email": "kaka@gmail.com",
+        "password": "$2y$12$75zpifkHXmx5TFjg0dZo1egqaiiB.xsaQAB102lUfOhr3ScLkOqBS"
+    },
+    {
+        "email": "amaliavera@gmail.com",
+        "password": "$2y$10$5NDDrKhJZ1sdNev.UVcKfe.YAxOFkpY.ZkEijmsZ2khz7xotwjDpi"
+    },
+    {
+        "email": "amavee@gmail.com",
+        "password": "$2y$10$UXj5uPVnv81OqkfX9lb4VO3CeEIQA.GsAQRXkeh.LrYGwNOMfr3cq"
+    }
+]
